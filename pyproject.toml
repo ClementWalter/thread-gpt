@@ -1,0 +1,16 @@
+[project]
+name = "thread-gpt"
+version = "0.1.0"
+description = "Local chat UI for Claude Code with infinitely nested, foldable threads"
+requires-python = ">=3.11"
+dependencies = ["starlette==1.10.0", "uvicorn==0.55.0"]
+
+[dependency-groups]
+dev = ["pytest==8.4.2", "httpx==0.28.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.uv]
+package = false
